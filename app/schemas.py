@@ -3,6 +3,12 @@ from datetime import date
 from sqlmodel import SQLModel
 
 
+class RegisterUser(SQLModel):
+    nombre_completo: str
+    correo: str
+    password: str
+
+
 class UsuarioCreate(SQLModel):
     nombre_completo: str
     correo: str
